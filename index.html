@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pratima — Interactive Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="stage" id="stage">
+    <canvas id="caustics"></canvas>
+    <div class="scrim"></div>
+
+    <header class="topbar">
+      <div class="brand">pratima.portfolio</div>
+      <button class="lang-toggle" id="langToggle" type="button">EN</button>
+    </header>
+
+    <section class="hero" aria-label="Introduction">
+      <div>
+        <h1>Hi, I'm Pratima.</h1>
+        <p>I am b.tech 1st year IT student at Banasthali Vidyapith</p>
+      </div>
+    </section>
+
+    <nav class="icon-layer" id="iconLayer" aria-label="Portfolio apps">
+      <button class="app-icon" style="left: 9%; top: 22%;" data-key="about" type="button">
+        <span class="app-tile">🐚</span>
+        <span class="app-label">About</span>
+      </button>
+
+      <button class="app-icon" style="left: 14%; top: 62%;" data-key="skills" type="button">
+        <span class="app-tile">💡</span>
+        <span class="app-label">Skills &amp; Expertise</span>
+      </button>
+
+      <button class="app-icon" style="left: 78%; top: 24%;" data-key="projects" type="button">
+        <span class="app-tile">💻</span>
+        <span class="app-label">Projects</span>
+      </button>
+
+      <button class="app-icon" style="left: 74%; top: 64%;" data-key="connect" type="button">
+        <span class="app-tile">📩</span>
+        <span class="app-label">Connect with Me</span>
+      </button>
+    </nav>
+
+    <div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="window">
+        <div class="window-bar">
+          <span id="modalTitle">Window</span>
+          <button class="close-btn" id="closeModal" type="button" aria-label="Close window">&times;</button>
+        </div>
+        <div class="window-body" id="modalBody"></div>
+      </div>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
